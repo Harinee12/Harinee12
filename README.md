@@ -1,19 +1,23 @@
 # Harini G
 
 <p align="center">
-  **B.Tech Information Technology | AI & Machine Learning | Deep Learning**
+  <b>B.Tech Information Technology | AI & Machine Learning | Deep Learning</b>
 </p>
 
 <p align="center">
-  ![GitHub](https://img.shields.io/badge/GitHub-Harinee12-black?style=for-the-badge&logo=github)
-  ![LinkedIn](https://img.shields.io/badge/LinkedIn-Harini%20G-blue?style=for-the-badge&logo=linkedin)
+  <a href="https://github.com/Harinee12/Harinee12">
+    <img src="https://img.shields.io/badge/GitHub-Harinee12-black?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/harini-govindarajan-8110059553it/">
+    <img src="https://img.shields.io/badge/LinkedIn-Harini%20G-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
 </p>
 
 ---
 
 ## 👩‍💻 About Me
 
-I'm an Information Technology undergraduate at St. Joseph's Institute of Technology, Chennai, passionate about **Artificial Intelligence, Machine Learning, Deep Learning, and Data Science**.
+I'm an Information Technology undergraduate at **St. Joseph's Institute of Technology, Chennai**, passionate about **Artificial Intelligence, Machine Learning, Deep Learning, and Data Science**.
 
 I enjoy developing intelligent applications, experimenting with machine learning models, exploring deep learning architectures, and solving real-world problems through technology.
 
@@ -33,9 +37,13 @@ My interests include:
 
 ### 💻 Programming Languages
 
-![Python](https://skillicons.dev/icons?i=python)
-![Java](https://skillicons.dev/icons?i=java)
-![SQL](https://img.shields.io/badge/SQL-Database-blue?style=flat-square)
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java" alt="Python and Java"/>
+</p>
+
+- Python
+- Java
+- SQL
 
 ### 🤖 Machine Learning & AI
 
@@ -48,8 +56,9 @@ My interests include:
 
 ### 🧠 Deep Learning
 
-![PyTorch](https://skillicons.dev/icons?i=pytorch)
-![TensorFlow](https://skillicons.dev/icons?i=tensorflow)
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow" alt="Deep Learning Tools"/>
+</p>
 
 - Neural Networks
 - Convolutional Neural Networks (CNN)
@@ -75,8 +84,9 @@ My interests include:
 
 ### 📊 Data Science & Analytics
 
-![NumPy](https://skillicons.dev/icons?i=numpy)
-![Pandas](https://skillicons.dev/icons?i=pandas)
+<p>
+  <img src="https://skillicons.dev/icons?i=numpy,pandas" alt="NumPy and Pandas"/>
+</p>
 
 - NumPy
 - Pandas
@@ -86,9 +96,9 @@ My interests include:
 
 ### 🔧 Tools & Platforms
 
-![Git](https://skillicons.dev/icons?i=git)
-![GitHub](https://skillicons.dev/icons?i=github)
-![VS Code](https://skillicons.dev/icons?i=vscode)
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Development Tools"/>
+</p>
 
 - Google Colab
 - Jupyter Notebook
