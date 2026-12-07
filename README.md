@@ -1,26 +1,31 @@
 # Harini G
 
-\<p align="center">   B.Tech Information Technology | AI & Machine Learning | Deep Learning Enthusiast \</p>
+<p align="center">
+  **B.Tech Information Technology | AI & Machine Learning | Deep Learning**
+</p>
 
-\<p align="center">   \<a href="[https://github.com/Harinee12](https://github.com/Harinee12)">     \<img src="[https://img.shields.io/badge/GitHub-Harinee12-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Harinee12-black?style=for-the-badge\&logo=github)"/>   \</a>   \<a href="[https://www.linkedin.com/in/harini-govindarajan](https://www.linkedin.com/in/harini-govindarajan)">     \<img src="[https://img.shields.io/badge/LinkedIn-Harini%20G-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Harini%20G-blue?style=for-the-badge\&logo=linkedin)"/>   \</a>   \<a href="[https://leetcode.com/u/harini18_05/](https://leetcode.com/u/harini18_05/)">     \<img src="[https://img.shields.io/badge/LeetCode-harini18__05-orange?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-harini18__05-orange?style=for-the-badge\&logo=leetcode)"/>   \</a> \</p>
+<p align="center">
+  ![GitHub](https://img.shields.io/badge/GitHub-Harinee12-black?style=for-the-badge&logo=github)
+  ![LinkedIn](https://img.shields.io/badge/LinkedIn-Harini%20G-blue?style=for-the-badge&logo=linkedin)
+</p>
 
 ---
 
-## 👩‍💻 Professional Summary
+## 👩‍💻 About Me
 
-Information Technology undergraduate passionate about **Artificial Intelligence, Machine Learning, Deep Learning, and Data Science**.
+I'm an Information Technology undergraduate at St. Joseph's Institute of Technology, Chennai, passionate about **Artificial Intelligence, Machine Learning, Deep Learning, and Data Science**.
 
-Experienced in developing AI/ML-based applications, working with machine learning algorithms, deep learning architectures, computer vision, and natural language processing. Interested in applying intelligent computational techniques to solve real-world problems through research and practical implementation.
+I enjoy developing intelligent applications, experimenting with machine learning models, exploring deep learning architectures, and solving real-world problems through technology.
 
-Focused on:
+My interests include:
 
 - Artificial Intelligence and Machine Learning
 - Deep Learning and Neural Networks
-- Computer Vision and Image Processing
+- Computer Vision and Medical Image Analysis
 - Natural Language Processing
 - Python and Java Programming
+- AI Research and Model Development
 - Data Structures and Algorithms
-- Research and AI-based Application Development
 
 ---
 
@@ -28,28 +33,29 @@ Focused on:
 
 ### 💻 Programming Languages
 
-- Python
-- Java
-- SQL
+![Python](https://skillicons.dev/icons?i=python)
+![Java](https://skillicons.dev/icons?i=java)
+![SQL](https://img.shields.io/badge/SQL-Database-blue?style=flat-square)
 
-### 🤖 Artificial Intelligence & Machine Learning
+### 🤖 Machine Learning & AI
 
-- Machine Learning Algorithms
-- Supervised and Unsupervised Learning
-- Model Training and Evaluation
-- Feature Engineering
-- Classification and Prediction
 - Scikit-learn
 - XGBoost
+- Supervised and Unsupervised Learning
+- Classification and Prediction
+- Feature Engineering
+- Model Training and Evaluation
 
 ### 🧠 Deep Learning
+
+![PyTorch](https://skillicons.dev/icons?i=pytorch)
+![TensorFlow](https://skillicons.dev/icons?i=tensorflow)
 
 - Neural Networks
 - Convolutional Neural Networks (CNN)
 - Transfer Learning
 - EfficientNet
-- PyTorch
-- TensorFlow Fundamentals
+- Deep Learning Model Optimization
 
 ### 👁 Computer Vision
 
@@ -61,14 +67,16 @@ Focused on:
 
 ### 📝 Natural Language Processing
 
-- Text Classification
-- Transformer Models
 - BERT and LegalBERT
 - Sentence Transformers
+- Text Classification
 - Semantic Search
 - FAISS
 
-### 📊 Data Analysis & Visualization
+### 📊 Data Science & Analytics
+
+![NumPy](https://skillicons.dev/icons?i=numpy)
+![Pandas](https://skillicons.dev/icons?i=pandas)
 
 - NumPy
 - Pandas
@@ -78,8 +86,10 @@ Focused on:
 
 ### 🔧 Tools & Platforms
 
-- Git & GitHub
-- VS Code
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
+![VS Code](https://skillicons.dev/icons?i=vscode)
+
 - Google Colab
 - Jupyter Notebook
 - Streamlit
@@ -88,7 +98,7 @@ Focused on:
 
 ## 💼 Experience
 
-### Cognifyz Technologies — *2025*
+### Cognifyz Technologies | 2025
 
 **Data Science Intern**
 
@@ -96,13 +106,13 @@ Focused on:
 - Explored datasets to identify patterns and generate insights.
 - Gained practical exposure to data-driven problem solving.
 
-### Extrazee Technologies — *2024*
+### Extrazee Technologies | 2024
 
 **Python Development Intern**
 
 - Worked on application development using Python.
 - Applied programming concepts to practical development tasks.
-- Improved programming and problem-solving skills.
+- Strengthened Python programming and problem-solving skills.
 
 ---
 
@@ -110,65 +120,78 @@ Focused on:
 
 ### 1. RareCardioNet – Rare Arrhythmia Detection
 
-- Proposed a foundation-model-anchored approach for rare arrhythmia detection.
-- Explored stratified conformal prediction and adaptive rare-class calibration.
-- Focused on improving reliable classification of underrepresented cardiac arrhythmia classes.
+- Research project focused on rare cardiac arrhythmia detection.
+- Explores foundation-model-anchored learning and stratified conformal prediction.
+- Investigates adaptive calibration for underrepresented classes.
 - Research paper accepted at INERT-CON'26.
 
-**Technologies:** Python, Machine Learning, Deep Learning, Foundation Models, Conformal Prediction
+**Technologies:** Python, Machine Learning, Foundation Models, Conformal Prediction
 
 ### 2. Brain Tumor Detection and Classification
 
-- Developed a deep learning-based brain tumor classification system using MRI images.
-- Used EfficientNet-B0 architecture for image classification.
-- Implemented image preprocessing and model inference using PyTorch.
-- Developed a Streamlit interface for uploading MRI scans and displaying predictions.
-- Classified images into Glioma, Meningioma, Pituitary, and No Tumor categories.
+- Developed a deep learning-based brain tumor classification application using MRI images.
+- Implemented EfficientNet-B0 for image classification.
+- Used PyTorch for model training and inference.
+- Built a Streamlit application for MRI image uploads and prediction.
+- Supports Glioma, Meningioma, Pituitary, and No Tumor categories.
 
-**Technologies:** Python, PyTorch, EfficientNet-B0, Deep Learning, Streamlit
+**Technologies:** Python, PyTorch, EfficientNet-B0, Computer Vision, Streamlit
 
 ### 3. Legal Document Classification using AI
 
-- Developed a legal document classification approach using LegalBERT and machine learning.
-- Used Sentence Transformers for semantic representation of legal text.
-- Explored FAISS for efficient similarity search and XGBoost for classification.
-- Worked with legal document categories: Accepted, Rejected, and Other.
+- Developed an AI-based legal document classification approach.
+- Used LegalBERT and Sentence Transformers for semantic text representation.
+- Explored FAISS for similarity search.
+- Applied XGBoost for classification into Accepted, Rejected, and Other categories.
 
-**Technologies:** Python, LegalBERT, Sentence Transformers, FAISS, XGBoost, NLP
+**Technologies:** Python, LegalBERT, Sentence Transformers, FAISS, XGBoost
 
-### 4. EcoScan – AI-Based Waste Classification
+### 4. Energy Consumption AI
+
+- Explored machine learning approaches for energy consumption analysis and prediction.
+- Worked with data processing and model development.
+
+**Technologies:** Python, Machine Learning, Pandas, Scikit-learn
+
+### 5. EcoScan – AI-Based Waste Classification
 
 - Developed a waste classification system using Python and OpenCV.
-- Used a custom dataset to identify plastic, paper, and glass waste.
-- Implemented image-based detection to support automated waste segregation.
+- Used a custom dataset to identify plastic, paper, and glass.
+- Explored computer vision for automated waste segregation.
 
-**Technologies:** Python, OpenCV, Computer Vision, Machine Learning
+**Technologies:** Python, OpenCV, Computer Vision
 
 ---
 
 ## 📚 Research & Publications
 
-### INERT-CON'26 – Research Paper Accepted
+### INERT-CON'26 – Accepted Research Paper
 
 **RareCardioNet: Foundation-Model-Anchored, Stratified-Conformal Rare Arrhythmia Detection with Adaptive Rare-Class Calibration**
 
 - Research focused on rare arrhythmia detection.
-- Explored foundation-model-based approaches and stratified conformal prediction.
-- Addressed rare-class calibration and reliable classification.
+- Investigates foundation-model-based approaches.
+- Explores stratified conformal prediction and adaptive rare-class calibration.
 
 ---
 
-## 🧩 LeetCode Live Stats
+## 🧩 LeetCode Statistics
 
-\<p align="center">   \<img src="[https://leetcard.jacoblin.cool/harini18_05?theme=dark&font=Karma&ext=contest](https://leetcard.jacoblin.cool/harini18_05?theme=dark\&font=Karma\&ext=contest)" alt="LeetCode Stats"/> \</p>
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/harini18_05?theme=dark&font=Karma&ext=contest" alt="LeetCode Statistics"/>
+</p>
 
 ---
 
-## 📊 GitHub Live Stats
+## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Harinee12&show_icons=true&theme=tokyonight&hide_title=true](https://github-readme-stats.vercel.app/api?username=Harinee12\&show_icons=true\&theme=tokyonight\&hide_title=true)" alt="GitHub Statistics"/> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Harinee12&show_icons=true&theme=tokyonight&hide_title=true" alt="GitHub Statistics"/>
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Harinee12&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=Harinee12\&theme=tokyonight)" alt="GitHub Contribution Streak"/> \</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Harinee12&theme=tokyonight" alt="GitHub Contribution Streak"/>
+</p>
 
 ---
 
@@ -186,33 +209,31 @@ St. Joseph's Institute of Technology, Chennai
 
 ## 🏆 GitHub Achievements
 
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=Harinee12&theme=flat&no-frame=true&margin-w=10](https://github-profile-trophy.vercel.app/?username=Harinee12\&theme=flat\&no-frame=true\&margin-w=10)" alt="GitHub Trophies"/>
-\</p>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Harinee12&theme=flat&no-frame=true&margin-w=10" alt="GitHub Achievements"/>
+</p>
 
 ---
 
-## 🎯 Current Focus
+## 🎯 Currently Working On
 
-- Strengthening Machine Learning and Deep Learning fundamentals.
-- Improving Python and Java programming.
-- Practicing Data Structures and Algorithms.
+- Strengthening Python and Java programming.
+- Mastering Data Structures and Algorithms.
+- Deepening Machine Learning and Deep Learning knowledge.
 - Exploring advanced neural network architectures.
-- Working on AI research and practical ML applications.
-- Improving model performance, evaluation, and optimization.
+- Developing AI-based projects and research applications.
+- Improving model evaluation and optimization techniques.
 
 ---
 
-## ✨ Closing Note
+## ✨ My Philosophy
 
-I believe in learning through experimentation, building intelligent solutions, and continuously improving my technical knowledge.
+<p align="center">
+  <b>Think. Experiment. Build. Innovate.</b>
+  <br/>
+  <i>Turning ideas into intelligent solutions through continuous learning.</i>
+</p>
 
-\<p align="center">
-&#x20; \<b>Explore. Experiment. Learn. Innovate.\</b>
-&#x20; \<br/>
-&#x20; \<i>Building intelligent solutions, one project at a time.\</i>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight](https://quotes-github-readme.vercel.app/api?type=horizontal\&theme=tokyonight)"/>
-\</p>
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote"/>
+</p>
